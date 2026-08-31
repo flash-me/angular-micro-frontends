@@ -1,3 +1,5 @@
+
+
 # ![Micro Frontends Logo](demo/mfe_logo.png) Angular Micro Frontends
 
 ## Pure Angular toolchain without 3rd party
@@ -24,7 +26,7 @@ Enjoy it. Or not. It's up to you.
    ([also ESM, which is basically used to create the other formats](https://github.com/ng-packagr/ng-packagr/blob/master/src/lib/ng-package/entry-point/write-bundles.transform.ts#L46))
 4. We could make use of UMD, but it's deprecated, so we stick with ESM.
 
-A curcial step is to "link" the angular packages in fully compilation mode. (which is done in this repo as a postinstall step).
+A crucial step is to "link" the angular packages in fully compilation mode. (which is done in this repo as a postinstall step).
 It is also important to build your micro frontends with ivy. This is required, so a runtime compilation is not necessary anymore.
 
 Basically
